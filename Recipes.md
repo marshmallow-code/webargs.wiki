@@ -19,7 +19,7 @@ class ArgSchema(Schema):
         return data
 ```
 
-See the [documentation](http://webargs.readthedocs.org/en/latest/quickstart.html#marshmallow-integration) for how to use marshmallow schemas in webargs.
+See the [documentation](https://webargs.readthedocs.io/en/latest/advanced.html#marshmallow-integration) for how to use marshmallow schemas in webargs.
 
 Since you now have access to all fields in the `data` argument of your `post_load` method, you can do cross preprocessing, meaning you can change the value of one field based upon the value of another.
 
