@@ -1,4 +1,4 @@
-A list of a few marshmallow-related repositories. Please don't hesitate to add yours here.
+A list of a few webargs-related repositories. Please don't hesitate to add yours here.
 
 ## Projects using webargs
 
