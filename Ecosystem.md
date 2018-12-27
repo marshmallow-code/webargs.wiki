@@ -7,4 +7,5 @@ A list of a few webargs-related repositories. Please don't hesitate to add yours
 
 ## Support for other frameworks
 
-* [EndurantDevs/webargs-sanic](https://github.com/EndurantDevs/webargs-sanic) - [Sanic](https://github.com/huge-success/sanic) integration with webargs.
+* [EndurantDevs/webargs-sanic](https://github.com/EndurantDevs/webargs-sanic) - [Sanic](https://github.com/huge-success/sanic) integration.
+* [tyler46/nameko-webargs](https://github.com/tyler46/nameko-webargs) - [nameko](https://www.nameko.io/) integration
