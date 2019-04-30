@@ -12,3 +12,4 @@ A list of a few webargs-related repositories. Please don't hesitate to add yours
 * [EndurantDevs/webargs-sanic](https://github.com/EndurantDevs/webargs-sanic) - [Sanic](https://github.com/huge-success/sanic) integration.
 * [sloria/webargs-starlette](https://github.com/sloria/webargs-starlette) - [Starlette](https://github.com/encode/starlette) integration. Supports using type annotations to define request arguments.
 * [tyler46/nameko-webargs](https://github.com/tyler46/nameko-webargs) - [nameko](https://www.nameko.io/) integration.
+* [esfoobar/webargs-quart](https://github.com/esfoobar/webargs-quart) - [Quart](https://gitlab.com/pgjones/quart) integration.
