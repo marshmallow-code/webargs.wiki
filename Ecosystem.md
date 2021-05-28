@@ -4,7 +4,8 @@ A list of a few webargs-related repositories. Please don't hesitate to add yours
 
 * [Jaza/flask-restplus-patched](https://github.com/Jaza/flask-restplus-patched) - Extends Flask-RestPlus so it can handle marshmallow schemas and webargs arguments.
 * [mostafa/grest](https://github.com/mostafa/grest) - RESTful API development framework on top of Python, Flask, Neo4j and Neomodel.
-* [Nobatek/flask-rest-api](https://github.com/Nobatek/flask-rest-api) - REST API framework built upon marshmallow, webargs, and apispec.
+* [flask-smorest](https://github.com/marshmallow-code/flask-smorest) - REST API framework built upon marshmallow, webargs, and apispec.
+* [APIFlask](https://github.com/greyli/apiflask/) - Lightweight Python web API framework based on Flask and marshmallow-code projects.
 * [tiangolo/full-stack](https://github.com/tiangolo/full-stack) - Full stack, modern web application generator. Uses Flask and webargs on the backend.
 
 ## Support for other frameworks
